@@ -269,6 +269,37 @@ html:not(.js) .menu-btn{display:none}
 .enq{background:var(--cream)}
 @media (max-width:980px){.agrid{grid-template-columns:1fr}}
 @media (max-width:480px){.acard dl{grid-template-columns:1fr;gap:.1rem}.acard dt{margin-top:.6rem}}
+
+/* Mobile/tablet: center stacked content, data blocks and pill rows */
+@media (max-width:980px){
+  .hero .grid{justify-items:center}
+  .hero .grid > :not(.seal-wrap){text-align:center;width:100%}
+  .hero .lede{margin-inline:auto}
+  .hero .actions{justify-content:center}
+  .chips{justify-content:center;align-items:center}
+  .chips li{display:inline-flex;align-items:center;justify-content:center;text-align:center}
+  .sec-head{text-align:center;margin-inline:auto}
+  .cbox{text-align:center}
+  .cbox .actions{justify-content:center}
+  .inc{text-align:left}
+  .inc h3{text-align:center}
+}
+@media (max-width:760px){
+  .hero h1 .nw{white-space:normal}
+  .phead,.phead .wrap{text-align:center}
+  .phead p{margin-inline:auto}
+  .card .body,.mkt,.w,.step,.caddr,.acard{text-align:center}
+  .tags{justify-content:center;align-items:center}
+  .tags li{display:inline-flex;align-items:center;justify-content:center;text-align:center}
+  .step .n,.w svg{margin-inline:auto}
+  .cbox .actions .btn{flex:1 1 100%;justify-content:center}
+  footer.site,.frow,.legal{text-align:center}
+  .frow,footer ul,.legal{justify-content:center}
+  footer .brand{justify-content:center}
+}
+@media (max-width:480px){
+  .acard dl{justify-items:center;text-align:center}
+}
 </style>
 </head>
 <body>
